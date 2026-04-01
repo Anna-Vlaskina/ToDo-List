@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Туду лист</title>
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/style.css">
+  </head>
+  <body class="page">
+    <main class="main"> 
+      <article class="task‑list‑container">
+        <h2 class="heading">To Do List</h2>
+        <form class="form-add" id="taskForm">
+          <input class="input input-add" id="newTaskInput" type="text" placeholder="New task title" value="" />
+          <button class="button-add-task" id="addTask" type="submit">Add</button>
+        </form>
+        <form class="form-search">
+          <input class="input input-search" id="searchTaskInput" type="text" placeholder="Search task" value="" />
+          <button class="button-search-task button-icon" id="searchButton" type="button"></button>
+        </form>
+        <div class="container-counter">
+          <div>
+            Total Tasks:
+            <span id="counterValue">0</span>
+          </div>
+          <button class="button-delete-all" id="deleteAll" type="button">Delete All</button>
+        </div>
+        <ul id="taskList">
+          <li class="item">Задач нет</li>
+          <!-- <li class="item">
+            <div class="container-item">
+              <button class="button-item-done button-icon" type="button"></button>
+              <span>задача</span>
+              <button class="button-item-dell task-delete button-icon" type="button"></button>
+            </div>
+          </li>      -->
+        </ul>
+      </article> 
+    </main>
+        
+    <script src="script.js"></script>
+  </body>
+</html>
